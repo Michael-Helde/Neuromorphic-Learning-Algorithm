@@ -1,0 +1,6 @@
+jupyterlab>=4.2,<5
+ipykernel>=6.29,<8
+matplotlib==3.10.8
+numpy==2.3.5
+scikit-learn==1.8.0
+Pillow>=10

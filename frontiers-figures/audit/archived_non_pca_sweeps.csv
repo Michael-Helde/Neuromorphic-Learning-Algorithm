@@ -1,0 +1,89 @@
+modality,replicate,proportion_occluded,mean_similarity,source
+Odors,mean of 5,0.0,1.0,printed sweep
+Odors,mean of 5,0.1,1.0,printed sweep
+Odors,mean of 5,0.2,0.99835616,printed sweep
+Odors,mean of 5,0.3,0.99835616,printed sweep
+Odors,mean of 5,0.4,0.99945205,printed sweep
+Odors,mean of 5,0.5,0.96238023,printed sweep
+Odors,mean of 5,0.6,0.86197563,printed sweep
+Odors,mean of 5,0.7,0.77977748,printed sweep
+Odors,mean of 5,0.8,0.41845263,printed sweep
+Odors,mean of 5,0.9,0.12374037,printed sweep
+Odors,mean of 5,1.0,0.03740789,printed sweep
+Images,1,0.0,0.99692308,printed class mean
+Images,1,0.1,0.95538235,printed class mean
+Images,1,0.2,0.90675647,printed class mean
+Images,1,0.3,0.86523738,printed class mean
+Images,1,0.4,0.6783006,printed class mean
+Images,1,0.5,0.58159232,printed class mean
+Images,1,0.6,0.4214857,printed class mean
+Images,1,0.7,0.25749243,printed class mean
+Images,1,0.8,0.16417163,printed class mean
+Images,1,0.9,0.09518571,printed class mean
+Images,1,1.0,0.03349707,printed class mean
+Images,2,0.0,0.99692308,printed class mean
+Images,2,0.1,0.96996024,printed class mean
+Images,2,0.2,0.88074761,printed class mean
+Images,2,0.3,0.82608195,printed class mean
+Images,2,0.4,0.67448828,printed class mean
+Images,2,0.5,0.42918986,printed class mean
+Images,2,0.6,0.39986703,printed class mean
+Images,2,0.7,0.25255069,printed class mean
+Images,2,0.8,0.15435177,printed class mean
+Images,2,0.9,0.08859863,printed class mean
+Images,2,1.0,0.03513108,printed class mean
+Images,3,0.0,0.99692308,printed class mean
+Images,3,0.1,0.94359471,printed class mean
+Images,3,0.2,0.9050596,printed class mean
+Images,3,0.3,0.80892872,printed class mean
+Images,3,0.4,0.76568552,printed class mean
+Images,3,0.5,0.5530305,printed class mean
+Images,3,0.6,0.36673443,printed class mean
+Images,3,0.7,0.25466965,printed class mean
+Images,3,0.8,0.18348475,printed class mean
+Images,3,0.9,0.08131503,printed class mean
+Images,3,1.0,0.03164751,printed class mean
+Images,4,0.0,0.99692308,printed class mean
+Images,4,0.1,0.95792809,printed class mean
+Images,4,0.2,0.88079582,printed class mean
+Images,4,0.3,0.80258474,printed class mean
+Images,4,0.4,0.64175351,printed class mean
+Images,4,0.5,0.57350444,printed class mean
+Images,4,0.6,0.38273724,printed class mean
+Images,4,0.7,0.26725358,printed class mean
+Images,4,0.8,0.15076499,printed class mean
+Images,4,0.9,0.08760509,printed class mean
+Images,4,1.0,0.03650796,printed class mean
+Images,5,0.0,0.99692308,printed class mean
+Images,5,0.1,0.96697238,printed class mean
+Images,5,0.2,0.93986439,printed class mean
+Images,5,0.3,0.7960268,printed class mean
+Images,5,0.4,0.64375776,printed class mean
+Images,5,0.5,0.51887952,printed class mean
+Images,5,0.6,0.41823843,printed class mean
+Images,5,0.7,0.23720605,printed class mean
+Images,5,0.8,0.16256379,printed class mean
+Images,5,0.9,0.08859617,printed class mean
+Images,5,1.0,0.03075323,printed class mean
+Images,mean of 5,0.0,0.99692308,computed from printed class means
+Images,mean of 5,0.1,0.9587675539999999,computed from printed class means
+Images,mean of 5,0.2,0.902644778,computed from printed class means
+Images,mean of 5,0.3,0.819771918,computed from printed class means
+Images,mean of 5,0.4,0.680797134,computed from printed class means
+Images,mean of 5,0.5,0.5312393280000001,computed from printed class means
+Images,mean of 5,0.6,0.397812566,computed from printed class means
+Images,mean of 5,0.7,0.25383448,computed from printed class means
+Images,mean of 5,0.8,0.16306738599999998,computed from printed class means
+Images,mean of 5,0.9,0.088260126,computed from printed class means
+Images,mean of 5,1.0,0.033507369999999995,computed from printed class means
+Audio (one yes),1,0.0,0.9950445790847742,computed from saved gamma codes
+Audio (one yes),1,0.1,0.986598236820216,computed from saved gamma codes
+Audio (one yes),1,0.2,0.9863670982482864,computed from saved gamma codes
+Audio (one yes),1,0.3,0.9779207559837282,computed from saved gamma codes
+Audio (one yes),1,0.4,0.9441268389594459,computed from saved gamma codes
+Audio (one yes),1,0.5,0.9247609714758248,computed from saved gamma codes
+Audio (one yes),1,0.6,0.6594019418460302,computed from saved gamma codes
+Audio (one yes),1,0.7,0.6210173063958878,computed from saved gamma codes
+Audio (one yes),1,0.8,0.2683445114492175,computed from saved gamma codes
+Audio (one yes),1,0.9,0.09273689182396945,computed from saved gamma codes
+Audio (one yes),1,1.0,0.036615871570667174,computed from saved gamma codes
